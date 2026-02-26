@@ -1,0 +1,12 @@
+services:
+  websocket-app:
+    build:
+      context: ./backend/
+      dockerfile: ../.docker/golang/Dockerfile
+  
+  nginx:
+    build: 
+      context: .
+      dockerfile: ./.docker/nginx/Dockerfile
+    ports:
+      - "80:80"
